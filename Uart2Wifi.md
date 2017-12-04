@@ -5,7 +5,7 @@ you can use this project to do experiment for network applications development.
 
 ### Usage:
 rebuild the project:
-make
+# make
 it will generate a executable program "u2w", To do test the program
 ./u2w
 
